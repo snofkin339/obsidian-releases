@@ -34767,5 +34767,12 @@
     "author": "bryanbans",
     "description": "Sync your notes to Notion pages, converting wiki-links along the way. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bryanbans/Notional"
+  },
+  {
+    "id": "terminal-rtl",
+    "name": "Terminal RTL",
+    "author": "Sahar Meiron",
+    "description": "Right-to-left (Hebrew/Arabic) bidi support for the embedded Terminal plugin. Makes terminal output read correctly RTL.",
+    "repo": "snofkin339/obsidian-terminal-rtl"
   }
 ]
